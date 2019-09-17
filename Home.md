@@ -1,1 +1,1 @@
-Welcome to the Admidio-Accounting wiki!
+Zusammenfassung der Funktionen.
